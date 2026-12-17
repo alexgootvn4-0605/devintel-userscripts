@@ -1,0 +1,24 @@
+{
+  "name": "devintel-userscripts",
+  "version": "1.0.0",
+  "description": "Open-core power-user browser userscripts for Shopify catalog inspection, GitHub CISA KEV CVE badging, and Y Combinator directory CSV export.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/userscripts.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexgootvn4-0605/devintel-userscripts.git"
+  },
+  "keywords": [
+    "userscript",
+    "tampermonkey",
+    "violentmonkey",
+    "greasyfork",
+    "shopify",
+    "cisa-kev",
+    "cve",
+    "ycombinator"
+  ]
+}
